@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Tesla 授权跳转中</title></head>
+<body>
+<p>正在完成 Tesla 只读授权，请稍候…</p>
+<script>
+const target = new URL("https://usagi-vehicle-reader.usagi-cao-2002.workers.dev/auth/callback");
+target.search = window.location.search;
+window.location.replace(target.toString());
+</script>
+</body>
+</html>
